@@ -15,4 +15,3 @@ npm run test:e2e   # full page test, needs Chromium
 - Your stories and taste are stored in `data/beat.db`. Delete that file to start over.
 - Set `PORT` to use another port.
 - Google News RSS is licensed for personal, non-commercial use only. Remove those feeds before sharing Beat publicly.
-# Beat
