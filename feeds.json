@@ -1,0 +1,49 @@
+{
+  "tech": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml" },
+    { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" },
+    { "name": "Wired", "url": "https://www.wired.com/feed/rss" },
+    { "name": "Hacker News", "url": "https://news.ycombinator.com/rss" },
+    { "name": "404 Media", "url": "https://www.404media.co/rss/" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/technology/rss" },
+    { "name": "Phys.org", "url": "https://phys.org/rss-feed/" },
+    { "name": "ScienceAlert", "url": "https://www.sciencealert.com/feed" },
+    { "name": "Google News: AI", "google": "\"artificial intelligence\"" }
+  ],
+  "world": [
+    { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/world/rss" },
+    { "name": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+    { "name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml" },
+    { "name": "France 24", "url": "https://www.france24.com/en/rss" },
+    { "name": "DW", "url": "https://rss.dw.com/rdf/rss-en-all" },
+    { "name": "The Washington Post", "url": "https://feeds.washingtonpost.com/rss/world" },
+    { "name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/world" },
+    { "name": "Google News: world", "google": "breaking world news" }
+  ],
+  "business": [
+    { "name": "Financial Times", "url": "https://www.ft.com/rss/home" },
+    { "name": "Bloomberg", "url": "https://feeds.bloomberg.com/markets/news.rss" },
+    { "name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" },
+    { "name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+    { "name": "Fortune", "url": "https://fortune.com/feed/" },
+    { "name": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" },
+    { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/business/rss" },
+    { "name": "Google News: markets", "google": "stock market" }
+  ],
+  "culture": [
+    { "name": "ESPN", "url": "https://www.espn.com/espn/rss/news" },
+    { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" },
+    { "name": "Sky Sports", "url": "https://www.skysports.com/rss/12040" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/sport/rss" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/culture/rss" },
+    { "name": "Variety", "url": "https://variety.com/feed/" },
+    { "name": "Rolling Stone", "url": "https://www.rollingstone.com/feed/" },
+    { "name": "IGN", "url": "https://www.ign.com/rss/articles/feed" },
+    { "name": "Polygon", "url": "https://www.polygon.com/rss/index.xml" },
+    { "name": "Google News: sport", "google": "NFL OR NBA OR \"Premier League\"" }
+  ]
+}
